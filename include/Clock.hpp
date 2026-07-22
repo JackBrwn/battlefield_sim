@@ -2,7 +2,12 @@
 
 class Clock {
 public:
-    Clock(/*Frequency maybe??*/) {
-        
-    }
-}
+    Clock();
+
+    void advance();
+    double const getCurrentTime();
+
+private:
+    double dt = 0.1;
+    double currentTime = 0.0;
+};

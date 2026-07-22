@@ -9,6 +9,8 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${PROJECT_SOURCE_DIR}/build)
 
 add_executable(${PROJECT_NAME}
     src/main.cpp
+    src/Simulation.cpp
+    src/Clock.cpp
 )
 
 target_include_directories(${PROJECT_NAME}

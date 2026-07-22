@@ -2,14 +2,12 @@
 
 class Simulation {
 public:
-
     Simulation();
     ~Simulation();
 
     bool init();
     void run();
     void shutdown();
-
 
 private:
     bool running = false;

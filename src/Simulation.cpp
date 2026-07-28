@@ -8,6 +8,8 @@ Simulation::Simulation():
     eventQueue()
 {};
 
+Simulation::~Simulation(){};
+
 bool Simulation::init() {
     if(scenario.load("placeHolder.json"))
         initialized = true;

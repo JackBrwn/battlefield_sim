@@ -1,13 +1,13 @@
 #include "Clock.hpp"
 
-Clock::Clock(double inputDt = 0.1):
+Clock::Clock(double inputDt) :
     dt(inputDt)
-{}
+{};
 
 void Clock::advance() {
     currentTime += dt;
 }
 
-double const getCurrentTime() {
+double Clock::getCurrentTime() const {
     return currentTime;
 }

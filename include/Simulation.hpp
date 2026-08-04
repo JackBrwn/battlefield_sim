@@ -1,5 +1,11 @@
 #pragma once
 
+#include "World.hpp"
+#include "Clock.hpp"
+#include "Scenario.hpp"
+#include "EventQueue.hpp"
+
+
 class Simulation {
 public:
     Simulation();
@@ -23,4 +29,4 @@ private:
     Scenario scenario;
 
     EventQueue eventQueue;
-}
+};

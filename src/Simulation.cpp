@@ -19,7 +19,7 @@ bool Simulation::init() {
 
 void Simulation::run() {
 
-    if(intialized) running = true;
+    if(initialized) running = true;
 
     while(running) {
         clock.advance();

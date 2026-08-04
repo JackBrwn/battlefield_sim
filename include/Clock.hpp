@@ -2,10 +2,10 @@
 
 class Clock {
 public:
-    Clock();
+    Clock(double inputDt = 0.1);
 
     void advance();
-    double const getCurrentTime();
+    double getCurrentTime() const;
 
 private:
     double dt = 0.1;

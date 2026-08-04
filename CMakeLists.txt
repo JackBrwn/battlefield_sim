@@ -7,11 +7,14 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${PROJECT_SOURCE_DIR}/build)
 
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 add_executable(${PROJECT_NAME}
     src/main.cpp
     src/Simulation.cpp
     src/Clock.cpp
     src/World.cpp
+    src/Scenario.cpp
 )
 
 target_include_directories(${PROJECT_NAME}
